@@ -69,7 +69,3 @@ This project is licensed under the terms described in the [LICENSE](LICENSE) fil
 ---
 
 Made with ❤️ by **Abhishek Kumar Singh**
-
-
-```bash
-git clone https://github.com/Saboo24/portfolio-showcase.git
