@@ -140,8 +140,12 @@ document.addEventListener("DOMContentLoaded", () => {
   showElement(designerText, 2800);    
 
   setTimeout(() => {
-    loadingScreen.style.opacity = '0';
-    setTimeout(() => loadingScreen.style.display='none', 500);
-    mainPage.classList.add("visible");
+    if (loadingScreen) {
+      loadingScreen.style.opacity = '0';
+      setTimeout(() => loadingScreen.style.display='none', 500);
+    }
+    if (mainPage) {
+      mainPage.classList.add("visible");
+    }
   }, 4000);
 });
