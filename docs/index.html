@@ -145,6 +145,39 @@
         <div class="projects-container">
 
     <div class="project-card">
+      <img src="images/dungeon-dragon-showcase.png" alt="C4 × Dungeon & Dragon Interactive Experience" data-gallery="dungeon-dragon" class="gallery-trigger">
+      <h3>C4 × Dungeon &amp; Dragon</h3>
+      <p>Interactive Figma-to-React event showcase with Motion animations, email OTP auth, QR passes &amp; coin wallet.</p>
+      <div class="skills">
+        <a href="#">React</a>
+        <a href="#">TypeScript</a>
+        <a href="#">Motion</a>
+        <a href="#">Email Auth</a>
+      </div>
+      <div class="btns">
+        <a href="https://github.com/abhixsin/dungeon-dragon-interactive" target="_blank" rel="noopener noreferrer" class="btn"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://abhixsin.github.io/dungeon-dragon-interactive/" target="_blank" rel="noopener noreferrer" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        <a href="#" data-gallery="dungeon-dragon" class="btn gallery-trigger"><i class="fas fa-images"></i> Screenshots</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/google-calendar-redesign.png" alt="Google Calendar Redesign" data-gallery="google-calendar" class="gallery-trigger">
+      <h3>Google Calendar Redesign</h3>
+      <p>Dark glassmorphism calendar UI from Figma with Day/Week/Month/Year views, event CRUD &amp; Google OAuth 2.0 sync.</p>
+      <div class="skills">
+        <a href="#">React</a>
+        <a href="#">TypeScript</a>
+        <a href="#">Tailwind v4</a>
+        <a href="#">Calendar API</a>
+      </div>
+      <div class="btns">
+        <a href="https://github.com/abhixsin/google-calendar-redesign" target="_blank" rel="noopener noreferrer" class="btn"><i class="fab fa-github"></i> GitHub</a>
+        <a href="#" data-gallery="google-calendar" class="btn gallery-trigger"><i class="fas fa-images"></i> Screenshots</a>
+      </div>
+    </div>
+
+    <div class="project-card">
       <img src="images/pramaan-directory.jpg" alt="Pramaan Directory">
       <h3>Pramaan Directory</h3>
       <p>Official Indian doctors &amp; Senior Advocates civic registry across 343+ cities with auto-sync, gov redirects, and dark mode.</p>
@@ -246,6 +279,21 @@
       <div class="btns">
         <a href="https://github.com/abhixsin/task-manager" target="_blank" rel="noopener noreferrer" class="btn"><i class="fab fa-github"></i> GitHub</a>
         <a href="https://abhixsin.github.io/task-manager/" target="_blank" rel="noopener noreferrer" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/chrono-void-fps.svg" alt="CHRONO-VOID FPS">
+      <h3>CHRONO-VOID FPS</h3>
+      <p>3D raycaster arena FPS with Bullet-Time &amp; Blink Dash encoded inside a single self-contained data URL.</p>
+      <div class="skills">
+        <a href="#">HTML5 Canvas</a>
+        <a href="#">Raycasting</a>
+        <a href="#">Data URL</a>
+      </div>
+      <div class="btns">
+        <a href="#" id="play-chrono-fps" class="btn"><i class="fas fa-play"></i> Play Live</a>
+        <a href="#" id="copy-chrono-fps" class="btn"><i class="fas fa-link"></i> Copy URL</a>
       </div>
     </div>
   </div>
@@ -350,6 +398,25 @@
     <p class="footer-copy">&copy; 2025 Abhishek. All Rights Reserved.</p>
   </div>
 </footer>
+
+     <!-- Screenshot Gallery Modal -->
+     <div id="gallery-modal" class="gallery-modal" aria-hidden="true">
+       <div class="gallery-backdrop"></div>
+       <div class="gallery-dialog" role="dialog" aria-modal="true" aria-labelledby="gallery-title">
+         <button type="button" class="gallery-close" aria-label="Close screenshots">&times;</button>
+         <div class="gallery-header">
+           <h3 id="gallery-title">Project Screenshots</h3>
+           <span id="gallery-counter">1 / 1</span>
+         </div>
+         <div class="gallery-stage">
+           <button type="button" class="gallery-nav gallery-prev" aria-label="Previous screenshot"><i class="fas fa-chevron-left"></i></button>
+           <img id="gallery-image" src="" alt="Project screenshot preview">
+           <button type="button" class="gallery-nav gallery-next" aria-label="Next screenshot"><i class="fas fa-chevron-right"></i></button>
+         </div>
+         <p id="gallery-caption" class="gallery-caption"></p>
+         <div id="gallery-thumbs" class="gallery-thumbs"></div>
+       </div>
+     </div>
 
      <script src="main.js"></script>
 </body>

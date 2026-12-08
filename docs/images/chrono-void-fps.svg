@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0f1f3d"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0e18"/>
+      <stop offset="100%" stop-color="#1b2640"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="200" fill="url(#sky)"/>
+  <rect y="200" width="640" height="200" fill="url(#floor)"/>
+  <!-- Raycasted 3D corridor walls -->
+  <polygon points="0,30 140,105 140,295 0,370" fill="#2b4585"/>
+  <polygon points="640,30 500,105 500,295 640,370" fill="#2b4585"/>
+  <polygon points="140,105 240,145 240,255 140,295" fill="#189ab4"/>
+  <polygon points="500,105 400,145 400,255 500,295" fill="#189ab4"/>
+  <rect x="240" y="145" width="160" height="110" fill="#0d1324"/>
+  <!-- Neon pillars -->
+  <rect x="172" y="122" width="26" height="156" fill="#22d3ee" opacity="0.85"/>
+  <rect x="442" y="122" width="26" height="156" fill="#22d3ee" opacity="0.85"/>
+  <!-- Enemy & Explosive Barrel -->
+  <rect x="298" y="168" width="44" height="68" rx="4" fill="#ff3b5c"/>
+  <rect x="309" y="182" width="22" height="10" fill="#090d16"/>
+  <rect x="256" y="202" width="24" height="44" rx="3" fill="#fb923c"/>
+  <!-- Crosshair -->
+  <g stroke="#5eead4" stroke-width="2.5">
+    <line x1="306" y1="200" x2="314" y2="200"/>
+    <line x1="326" y1="200" x2="334" y2="200"/>
+    <line x1="320" y1="186" x2="320" y2="194"/>
+    <line x1="320" y1="206" x2="320" y2="214"/>
+  </g>
+  <!-- Weapon Silhouette -->
+  <rect x="292" y="328" width="56" height="72" rx="4" fill="#334155"/>
+  <rect x="310" y="340" width="20" height="36" fill="#38bdf8"/>
+  <!-- Minimap & Label -->
+  <rect x="18" y="18" width="64" height="64" rx="6" fill="#050814" fill-opacity="0.8" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <circle cx="50" cy="50" r="4" fill="#ffffff"/>
+  <circle cx="58" cy="36" r="3" fill="#ff3b5c"/>
+  <circle cx="38" cy="40" r="3" fill="#fb923c"/>
+  <rect x="18" y="348" width="205" height="32" rx="6" fill="#050814" fill-opacity="0.8"/>
+  <text x="30" y="369" fill="#5eead4" font-family="monospace" font-size="15" font-weight="bold">CHRONO-VOID FPS</text>
+</svg>
